@@ -23,7 +23,7 @@ st.markdown(
       --coral: #ff6978;
     }
 
-    /* ---------- base ---------- */
+    /* base */
     html, body, [data-testid="stAppViewContainer"] {
       background: radial-gradient(ellipse at 78% -15%, #16323a 0, transparent 34%), var(--canvas);
       color: var(--text);
@@ -34,7 +34,7 @@ st.markdown(
     }
     h1, h2, h3, p, label { color: var(--text); }
 
-    /* ---------- sidebar (no wrapper box) ---------- */
+    /*   sidebar (no wrapper box)   */
     [data-testid="stSidebar"] { background: #0b121c; border-right: 1px solid var(--line); }
     [data-testid="stSidebar"] section { padding-top: 1.4rem; }
     [data-testid="stSidebar"] [data-testid="stCaptionContainer"] { font-size: .8rem; line-height: 1.5; }
@@ -42,14 +42,14 @@ st.markdown(
       background: #172231; color: var(--teal); padding: .1rem .35rem; border-radius: 5px;
     }
 
-    /* ---------- hero ---------- */
+    /*   hero   */
     .hero-wrap { display:flex; align-items:center; justify-content:space-between; gap:2rem; margin: .4rem 0 2rem; }
     .hero-kicker { color:var(--teal); text-transform:uppercase; letter-spacing:.16em; font-size:.72rem; font-weight:750; margin-bottom:.5rem; }
     .hero-title { font-size:2.55rem; line-height:1.1; font-weight:780; letter-spacing:-.03em; margin:0; color:#f5f8fc; }
     .hero-subtitle { color:var(--muted); font-size:1rem; margin:.72rem 0 0; max-width:760px; }
     .hero-badge { white-space:nowrap; border:1px solid #28504e; background:#102725; border-radius:999px; padding:.62rem .9rem; color:#a6f4e7; font-size:.78rem; font-weight:650; }
 
-    /* ---------- cards: only containers given a key, never every Streamlit block ---------- */
+    /*   cards: only containers given a key, never every Streamlit block   */
     .st-key-search_card, .st-key-clarify_card, .st-key-brief_card {
       background: linear-gradient(150deg, rgba(19,30,44,.96), rgba(13,21,32,.96));
       border: 1px solid var(--line);
@@ -60,7 +60,7 @@ st.markdown(
     /* kill the nested form box */
     [data-testid="stForm"] { border: 0 !important; padding: 0 !important; background: transparent !important; }
 
-    /* ---------- inputs ---------- */
+    /*   inputs   */
     [data-testid="stTextInput"] div[data-baseweb="input"],
     [data-testid="stTextInput"] div[data-baseweb="base-input"] {
       background: #172231 !important; border-color: #304156 !important; border-radius: 10px;
@@ -75,11 +75,11 @@ st.markdown(
     }
     div[data-baseweb="popover"] ul { background: #172231; }
 
-    /* ---------- slider (track/thumb color comes from theme primaryColor) ---------- */
+    /*   slider (track/thumb color comes from theme primaryColor)   */
     [data-testid="stSliderThumbValue"] { color: var(--teal); }
     [data-testid="stSliderTickBarMin"], [data-testid="stSliderTickBarMax"] { color: var(--muted); }
 
-    /* ---------- buttons ---------- */
+    /*   buttons   */
     div.stButton > button, div.stFormSubmitButton > button {
       border:0; border-radius:10px; background:linear-gradient(110deg, #ff6978, #ff806d); color:#160b12;
       font-weight:750; padding:.62rem 1.05rem; min-height:2.7rem; transition:transform .15s ease, filter .15s ease;
@@ -88,7 +88,7 @@ st.markdown(
       filter:brightness(1.08); transform:translateY(-1px); color:#160b12;
     }
 
-    /* ---------- metrics, tabs, misc ---------- */
+    /*   metrics, tabs, misc   */
     [data-testid="stMetric"] { background:linear-gradient(145deg,#131f2e,#101824); border:1px solid var(--line); border-radius:14px; padding:1rem 1.1rem; }
     [data-testid="stMetricLabel"] { color:var(--muted); font-size:.8rem; }
     [data-testid="stMetricValue"] { color:#f4f8fc; font-weight:730; }
@@ -118,13 +118,13 @@ st.markdown(
 
 
 with st.sidebar:
-    st.markdown("### 🧭 Talent Market Scout")
+    st.markdown("### Talent Market Scout")
     st.caption("Market intelligence for hiring teams")
     st.divider()
     st.markdown("**Connected sources**")
-    st.markdown("🟢  Adzuna jobs API")
-    st.markdown("🟢  Gemini model")
-    st.markdown("🟢  Currency reference rates")
+    st.markdown("✅  Adzuna jobs API")
+    st.markdown("✅  Gemini model")
+    st.markdown("✅  Currency reference rates")
     st.divider()
     st.caption("API keys stay in your local `.env` file or Streamlit Cloud Secrets. Never commit keys to GitHub.")
     st.caption("Market coverage varies by role and location; all figures are based on retrieved listings.")
